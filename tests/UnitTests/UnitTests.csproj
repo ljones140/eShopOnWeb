@@ -30,6 +30,11 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="AutoMapper" />
+    <PackageReference Include="Azure.Identity" VersionOverride="1.11.4" />
+  <PackageReference Include="NuGet.Common" />
+  <PackageReference Include="NuGet.Packaging" />
+  <PackageReference Include="System.Text.Json" VersionOverride="8.0.5" />
     <Folder Include="ApplicationCore\Helpers\" />
   </ItemGroup>
 
